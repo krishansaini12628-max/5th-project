@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+    <h1><mark>Students Data Collection Form</mark></h1>
+    <p><b>Please fill all the details carefully.</b><i>All fields are mandetory.</i><u>Make sure information is correct.</u></p>
+    </center>
+    <hr>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+            Full Name:
+            <input type="text" placeholder="Enter your full name"><br><br>
+            Email:
+            <input type="email" placeholder="Enter your email address"><br><br>
+            Password:
+            <input type="password" placeholder="Enter Password"><br><br>
+            Age:
+            <input type="number"><br><br>
+            Date of Birth:
+            <input type="date"><br><br>
+            Upload Photo:
+            <input type="file">
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Academic information</legend>
+            Branch:
+            <input type="radio" name="Branch">BCA
+            <input type="radio" name="Branch">B.Tech
+            <br><br>
+            Skills:
+            <input type="checkbox">HTML
+            <input type="checkbox">CSS
+            <input type="checkbox">JavaScript
+            <input type="checkbox">Python
+            <br><br>
+            Select Year:
+            <select>
+                <option>--Select Year--</option>
+                <option>1st Year</option>
+                <option>2st Year</option>
+                <option>3st Year</option>
+                <option>4st Year</option>
+            </select>
+            <br><br>
+            Portfolio URL:
+            <input type="url" placeholder="https://example.com"><br><br>
+            Study Time:
+            <input type="time"><br><br>
+            Preffered Week:
+            <input type="week"><br><br>
+            Preffered Month:
+            <input type="month"><br><br>
+            Date & Time of Admission:
+            <input type="datetime-local"><br><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Feedback Section</legend>
+            Rate Your HTML Knowledge(0-10):
+            <input type="range" min="0" max="10">
+            <br><br>
+            Write your Feedback:<br>
+            <textarea id="feedback" name="Feedback" rows="4" cols="50" placeholder="Enter your feedback.........."></textarea><br><br>
+            <p><b><mark>Note: </mark></b>Range is between 0 to 10.</p>
+        </fieldset>
+        <br>
+        <center>
+         <input type="Submit" value="Submit form">
+         <input type="Reset" value="Reset form">
+         </center>
+        <hr>
+        <center>
+        <p><b>Thank you for registering!</b><i>We will contact you soon.</i></p>
+        </center>
+    </form>
+</body>
+
+</html>
